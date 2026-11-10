@@ -14,7 +14,7 @@ import io.github.intisy.ai.ir.IrStopReason;
  * calls a function reports {@code finishReason=STOP} with a {@code functionCall} part present.
  * The tool-use precedence (a {@code functionCall} in the content always yields
  * {@link IrStopReason#TOOL_USE}, regardless of {@code finishReason}) lives in the request/response
- * codecs that call {@link #toIr}, matching the battle-tested precedence in antigravity-auth's
+ * codecs that call {@link #toIr}, matching the battle-tested precedence in antigravity-provider's
  * {@code AntigravityStreamMapper} ({@code stopReason = "tool_use"} wins over the
  * {@code GEMINI_STOP} table).
  */

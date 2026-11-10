@@ -70,7 +70,7 @@ class CrossVendorTranslatorTest {
         assertEquals(1024L, ((Number) generationConfig.get("maxOutputTokens")).longValue());
         assertEquals(0.5, ((Number) generationConfig.get("temperature")).doubleValue());
 
-        // The functionCall/functionResponse pair correlates by name, exactly as antigravity-auth's
+        // The functionCall/functionResponse pair correlates by name, exactly as antigravity-provider's
         // format-bridging logic pairs a tool_use id to its name up front.
         Map<String, Object> secondTurnPart = (Map<String, Object>) ((List<Object>) ((Map<String, Object>) contents.get(1)).get("parts")).get(0);
         Map<String, Object> functionCall = (Map<String, Object>) secondTurnPart.get("functionCall");

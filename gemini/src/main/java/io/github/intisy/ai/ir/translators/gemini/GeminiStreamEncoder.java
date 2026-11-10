@@ -30,7 +30,7 @@ import java.util.Map;
  * {@code functionCall} always arrives with its whole {@code args} in one chunk, so
  * {@link ToolInputDeltaEvent} is buffered per open tool-use block and only flushed as a single
  * {@code functionCall} frame at the matching {@link ContentBlockStopEvent} (mirroring
- * {@code GeminiStreamDecoder}'s mirror-image handling and antigravity-auth's
+ * {@code GeminiStreamDecoder}'s mirror-image handling and antigravity-provider's
  * {@code AntigravityStreamMapper}, which likewise emits a function call's args as one complete
  * delta). {@link MessageDeltaEvent} is the natural home for the terminal chunk carrying
  * {@code finishReason} + the cumulative {@code usageMetadata}, matching real Gemini streaming

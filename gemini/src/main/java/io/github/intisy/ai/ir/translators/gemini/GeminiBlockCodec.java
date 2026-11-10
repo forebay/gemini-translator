@@ -18,7 +18,7 @@ import java.util.Set;
 
 /**
  * Gemini {@code Part} {@code Map} tree <-> {@link Block} hierarchy. Ported against the real Gemini
- * {@code generateContent} {@code Part} shapes confirmed by antigravity-auth's
+ * {@code generateContent} {@code Part} shapes confirmed by antigravity-provider's
  * {@code AntigravityFormatBridge}/{@code AntigravityStreamMapper} (the battle-tested
  * vendor-format bridge this module reuses as its fidelity reference): {@code text},
  * {@code inlineData{mimeType,data}}, {@code fileData{mimeType,fileUri}}, {@code
@@ -28,7 +28,7 @@ import java.util.Set;
  * <h2>tool_use / tool_result id pairing</h2>
  * A real Gemini {@code functionCall}/{@code functionResponse} {@code id} is OPTIONAL (only
  * populated for parallel function calling); Gemini otherwise pairs a response to its call by
- * {@code name}, exactly like antigravity-auth's format-bridging logic pre-maps a tool-use id
+ * {@code name}, exactly like antigravity-provider's format-bridging logic pre-maps a tool-use id
  * -&gt; name before emitting {@code functionResponse}. When a wire
  * {@code functionCall} carries no {@code id}, {@link #decodePart} synthesizes
  * {@link ToolUseBlock#id} from its {@code name} (flagged via {@link #EXT_ID_FROM_NAME} so
@@ -38,7 +38,7 @@ import java.util.Set;
  *
  * <h2>tool_result content</h2>
  * A real Gemini {@code functionResponse.response} is a free-form JSON object, not a content-block
- * list. The common shape this module (and antigravity-auth) produces is {@code {result: "<text>"}}
+ * list. The common shape this module (and antigravity-provider) produces is {@code {result: "<text>"}}
  * (optionally {@code isError}); {@link #decodePart} recognizes that shape and unwraps it into a
  * single {@link TextBlock} for IR consumers, restoring it exactly on {@link #encodePart}. Any other
  * shape (arbitrary {@code response} object) round-trips verbatim through
