@@ -1,0 +1,16 @@
+{
+  "format": 1,
+  "importName": "gemini-translator",
+  "description": "Converts Gemini's wire format to and from the neutral message format.",
+  "topics": [
+    "ai",
+    "ai-proxy",
+    "forebay",
+    "gemini",
+    "java",
+    "llm",
+    "teavm",
+    "translator",
+    "vendor-translator"
+  ]
+}
