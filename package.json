@@ -6,10 +6,6 @@
   "type": "module",
   "license": "MIT",
   "author": "intisy",
-  "repository": {
-    "type": "git",
-    "url": "https://github.com/forebay/gemini-translator.git"
-  },
   "keywords": [
     "gemini",
     "ir",
