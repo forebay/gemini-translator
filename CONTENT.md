@@ -66,7 +66,7 @@ npm install @intisy-ai/gemini-translator
 Java, as a `github-gradle` coordinate resolving this repo's released `:gemini` jar:
 
 ```groovy
-githubImplementation "intisy-ai:gemini-translator:1.1.0:gemini"
+githubImplementation "forebay:gemini-translator:1.1.0:gemini"
 ```
 
 No checkout of this repo or of `core-ir` is needed, or wanted: a nested checkout is a third

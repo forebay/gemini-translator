@@ -30,7 +30,7 @@ import java.util.Map;
  * {@code usageMetadata}). Line-buffers across {@link #decode} calls exactly like other stream
  * decoders in this module.
  *
- * <p>Reuses the battle-tested per-part state machine from antigravity-auth's
+ * <p>Reuses the battle-tested per-part state machine from antigravity-provider's
  * {@code AntigravityStreamMapper.handleObj} (open/close a content block on
  * {@code functionCall}/{@code thought}/{@code text} transitions; a real Gemini
  * {@code functionCall} always arrives with its full {@code args} in one chunk, so its block opens

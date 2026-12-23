@@ -19,7 +19,7 @@ import io.github.intisy.ai.ir.spi.Translator;
  * <p>No gson, no reflection: JSON (de)serialization goes through the injected {@link JsonCodec},
  * matching this module's SPI-injection pattern for every translator.
  *
- * <p>The IR&lt;-&gt;Gemini mapping is ported faithfully from antigravity-auth's already
+ * <p>The IR&lt;-&gt;Gemini mapping is ported faithfully from antigravity-provider's already
  * battle-tested vendor-format bridge against real cloudcode-pa
  * ({@code AntigravityFormatBridge}, {@code AntigravityStreamMapper}, {@code GeminiTransforms}) --
  * see {@code GeminiRequestCodec}/{@code GeminiResponseCodec}/{@code GeminiBlockCodec}'s javadoc

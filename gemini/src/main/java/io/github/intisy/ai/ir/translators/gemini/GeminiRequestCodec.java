@@ -42,7 +42,7 @@ import java.util.Set;
  * <h2>Tool-result folding + name pairing</h2>
  * Gemini pairs a {@code functionResponse} to its {@code functionCall} by {@code name} (an {@code
  * id} is only used for parallel calls); this codec pre-scans every {@link ToolUseBlock} across
- * {@code messages} into an id-&gt;name map before encoding, exactly mirroring antigravity-auth's
+ * {@code messages} into an id-&gt;name map before encoding, exactly mirroring antigravity-provider's
  * format-bridging pre-pass (fallback chain {@code toolNames[id] || id || "tool"}) -- the
  * battle-tested reference this module reuses.
  *
@@ -50,7 +50,7 @@ import java.util.Set;
  * IR's {@link IrThinking} has no {@code includeThoughts} field (most other vendors have no such
  * concept);
  * the Gemini value round-trips via the {@code $includeThoughts} request-level extension, defaulting
- * to {@code true} when absent (matching antigravity-auth's {@code buildGemini25ThinkingConfig}
+ * to {@code true} when absent (matching antigravity-provider's {@code buildGemini25ThinkingConfig}
  * default). See {@link GeminiFinishReason}/{@code GeminiResponseCodec} for the response-side
  * reasoning-token gap this same family of models exposes.
  */
